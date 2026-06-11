@@ -4,7 +4,7 @@
 $host = "localhost";
 $user = "root";
 $pass = "";
-$db   = "kingdom_system";
+$db   = "db-a";
 $konek = new mysqli($host, $user, $pass, $db);
 if ($konek->connect_error) {
     die(" Koneksi gagal: " . $konek->connect_error);
