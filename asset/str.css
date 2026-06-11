@@ -1,0 +1,63 @@
+.closing-report {
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  font-family: "Courier New", monospace;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* HEADER */
+.closing-header {
+  text-align: center;
+}
+
+.closing-logo {
+  width: 180px;
+  margin-bottom: 10px;
+}
+
+.closing-title {
+  font-weight: bold;
+}
+
+/* TANGGAL */
+.closing-date {
+  text-align: center;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* GARIS */
+.divider {
+  border-top: 1px dashed #000;
+  margin: 6px 0;
+}
+
+/* HEADER TABLE */
+.line-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+/* NAMA (BOLD) */
+.line-nama {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* JENIS (MAJU 4 KARAKTER) */
+.line-jenis {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 4ch; /* 🔥 INI KUNCI MAJU 4 KARAKTER */
+}
+
+/* TOTAL */
+.line-total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}

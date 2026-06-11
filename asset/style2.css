@@ -1,0 +1,26 @@
+.logo-image {
+  width: 80px;
+  height: 50px;
+  /* border-radius: 50%; */
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+#logoutCollapse {
+  background-color: #f8f9fa;
+  border-top: 1px solid #ccc;
+  padding: 10px;
+}
+
+#navbarNav .nav-link {
+  font-weight: bold;
+}
+
+.dataTables_wrapper .row:first-child {
+  margin-bottom: 20px;
+}
+
+.dataTables_filter input {
+  border-radius: 6px;
+  padding: 5px 10px;
+}

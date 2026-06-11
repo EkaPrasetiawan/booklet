@@ -1,0 +1,157 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* KERTAS A4 */
+.page {
+  width: 210mm;
+  height: 297mm;
+  padding: 10mm;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* CONTAINER DOKUMEN */
+.doc {
+  border: 1.5px solid black; /* sedikit lebih tegas */
+  margin-bottom: 20px;
+}
+
+/* ISI DALAM */
+.inner {
+  padding: 5px;
+}
+
+/* HEADER TABLE */
+.main-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.main-table td {
+  border-bottom: 1px solid black;
+  padding-bottom: 5px;
+}
+
+/* HEADER TEXT */
+.header {
+  margin-bottom: 10px;
+}
+
+.title-main {
+  text-align: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.header-number {
+  text-align: center;
+  margin-top: 4px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* LOGO */
+.logo img {
+  width: 90px;
+}
+
+/* INFO */
+.info-table {
+  margin-top: 15px;
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.info-table td {
+  padding: 2px 0;
+}
+
+/* CONTENT */
+.content {
+  margin-top: 15px;
+  min-height: 80px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.content div {
+  margin-bottom: 3px;
+}
+
+/* GRID BOOKLET (kalau dipakai) */
+.grid-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.grid-table td {
+  border: 1px solid black;
+  text-align: center;
+  padding: 4px;
+  font-size: 12px;
+  width: 20%;
+}
+
+/* TANDA TANGAN */
+.ttd {
+  width: 100%;
+  margin-top: 30px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+/* HEADER TTD */
+.ttd tr:first-child td {
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  font-weight: bold;
+}
+
+/* KOLOM */
+.ttd td {
+  width: 33%;
+  padding: 6px;
+  border-left: 1px solid black;
+  border-right: 1px solid black;
+}
+
+/* HILANGKAN DOUBLE BORDER SAMPING */
+.ttd td:first-child {
+  border-left: none;
+}
+
+.ttd td:last-child {
+  border-right: none;
+}
+
+/* AREA TANDA TANGAN */
+.ttd .space td {
+  height: 80px;
+}
+
+/* GARIS POTONG */
+.cut-line {
+  border: none;
+  border-top: 1px dashed black;
+  margin: 20px 0;
+}
+
+/* PRINT SETTING */
+@media print {
+  body {
+    margin: 0;
+  }
+
+  .page {
+    margin: 0;
+    padding: 10mm;
+  }
+
+  .cut-line {
+    page-break-after: avoid;
+  }
+}

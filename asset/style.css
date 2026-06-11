@@ -1,0 +1,106 @@
+.logo-image {
+  width: 80px;
+  height: 50px;
+  /* border-radius: 50%; */
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+#logoutCollapse {
+  background-color: #f8f9fa;
+  border-top: 1px solid #ccc;
+  padding: 10px;
+}
+
+#navbarNav .nav-link {
+  font-weight: bold;
+}
+
+/* ===== Horizontal Scroll Mobile ===== */
+
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Biar tabel tidak mengecil */
+.table {
+  min-width: 1000px; /* sesuaikan dengan jumlah kolom */
+}
+
+/* Scrollbar lebih halus (optional aesthetic) */
+.custom-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+
+/* Wrapper utama */
+.table-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Scroll horizontal */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Search agar tidak kepanjangan */
+#searchInput {
+  max-width: 250px;
+}
+
+/* Mobile adjustment */
+@media (max-width: 768px) {
+  #searchInput {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .table-wrapper {
+    padding: 0 5px;
+  }
+}
+
+.dataTables_wrapper {
+  width: 100%;
+}
+
+.card .table {
+  margin-bottom: 0;
+}
+
+table.dataTable {
+  width: 100% !important;
+}
+
+/* closing */
+.closing-report {
+  font-family: monospace;
+  font-size: 16px;
+  text-align: left;
+  max-width: 320px;
+  margin: auto;
+}
+
+.closing-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.closing-date {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.closing-pre {
+  white-space: pre;
+  margin: 0;
+}
